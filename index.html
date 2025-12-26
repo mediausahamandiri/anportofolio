@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-an-32w.png">
+  <title>Andhika Nugraha | Logo and Brand Indentity Designer</title>
+  <link rel="stylesheet" href="./dist/modern-normalize.css">
+  <link rel="stylesheet" href="./dist/style.css">
+  <link rel="stylesheet" href="./dist/bootstrap-icons/font/bootstrap-icons.min.css">
+</head>
+
+<body>
+  <!-- HEADER ========================================================================= -->
+  <header class="header" id="header">
+    <div class="overlay has-fade" id="nav-overlay"></div>
+    <nav class="nav wrapper">
+      <a href="#" class="nav__logo-top"><img src="./assets/images/nav-logo-desktop-132w.png"
+          alt="Andhika Nugraha - Navigation Logo" width="132" height="41">
+      </a>
+      <div class="nav__bar-menu" id="nav-barMenu">
+        <!-- Close button -->
+        <div class="nav__btn-close" id="nav-btnClose">
+          <i class="bi bi-x-lg"></i>
+        </div>
+        <ul class="nav__list">
+          <li class="nav__item">
+            <a href="#home" data-scroll-threshold="0" class="nav__link active-link">
+              <span class="nav__name">Home</span>
+            </a>
+          </li>
+          <li class="nav__item">
+            <a href="#projects" data-scroll-threshold="1254" class="nav__link">
+              <span class="nav__name">Projects</span>
+            </a>
+          </li>
+          <li class="nav__item">
+            <a href="#services" data-scroll-threshold="3379" class="nav__link">
+              <span class="nav__name">Services</span>
+            </a>
+          </li>
+          <li class="nav__item">
+            <a href="#blog" data-scroll-threshold="4210" class="nav__link">
+              <span class="nav__name">Blog</span>
+            </a>
+          </li>
+          <li class="nav__item">
+            <a href="#contact" data-scroll-threshold="4410" class="nav__link">
+              <span class="nav__name">Contact</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+      <div class="nav__bar-actions">
+        <!-- Download button -->
+        <div><i 
+          id="nav-bar-act-btnDownload"          
+          class="bi bi-download nav__btn-download"
+          aria-controls="nav-bar-act-panelDownload"></i>
+        </div>
+        <div
+          id="nav-bar-act-overlayPanelDownload"
+          class="nav__bar-act__overlay-panel-download"
+          data-active="false">
+        </div>
+        <div
+          id="nav-bar-act-panelDownload"
+          class="nav__bar-act__panel-download"
+          aria-hidden="true">
+          <div class="nav__bar-act__panel-download__title">
+            <i class="bi bi-download nav__bar-act__panel-download__icon"></i>
+            Download CV
+          </div>
+          <div class="nav__bar-act__panel-download__links">
+            <a href="./assets/docs/MyCurriculumVitae2025.pdf" download="MyCurriculumVitae2025.pdf">
+              <span class="nav__bar-act__panel-download__link" id="nav-bar-act-panelDownloadLink">
+              CV
+              </span>
+            </a>            
+          </div>
+        </div>
+
+        <!-- Email button -->
+        <a href="mailto:nugrandhika@gmail.com"><i class="bi bi-envelope nav__btn-email"></i></a>
+        <!-- Logo button -->
+        <a href="#">
+          <img src="./assets/images/nav-logo-mobile-25w.png" alt="Andhika Nugraha - Navigation Logo"
+            class="nav__btn-logo-bottom">
+        </a>
+        <!-- Whatsapp button -->
+        <a href="#"><i class="bi bi-whatsapp nav__btn-whatsapp"></i></a>
+        <!-- Hamburger button -->
+        <i class="bi bi-list nav__btn-hamburger" id="nav-btnHamburger"></i>
+      </div>
+    </nav>
+  </header>
+
+  <!-- MAIN - HERO ==================================================================== -->
+  <main>
+    <section class="hero" id="home">
+      <div class="wrapper hero__wrapper">
+        <picture class="lazy">
+          <source media="(min-width: 768px)" data-srcset="./assets/images/hero-an-desktop-613w.png 613w">
+          <source data-srcset="./assets/images/hero-an-mobile-313w.png 313w">
+          <img data-srcset="./assets/images/hero-an-mobile-313w.png" alt="Andhika Nugraha - Logo and Brand Indentity Designer"
+            class="hero__image">
+        </picture>
+        <div class="hero__ellipse-desktop"></div>
+        <div class="hero__content">
+          <h3 class="hero__branding">Hello! I'm Andhika Nugraha</h3>
+          <h1 class="hero__headline">
+            A Graphic Designer with More than 10 Years of Experience!
+          </h1>
+          <p class="hero__description">
+            I began my career as a logo &amp; brand identity
+            designer, starting my journey as a part-time
+            freelancer in 2009. I fully committed myself
+            to this field in 2020, which has provided me
+            with opportunities to work with hundreds of
+            clients. Whether starting from scratch or
+            perfecting an existing one, I am ready to
+            bring your Brand project to life.
+          </p>
+          <div class="hero__actions">
+            <div class="hero__act__btn-downloadCv">
+              <button
+                type="button"
+                id="hero-act-btnDownloadCvLink"
+                class="hero__act__btn-downloadCv__link"
+                aria-controls="hero-act-panelDownload">
+                Download CV
+              </button>
+            </div>
+            <div
+              id="hero-act-overlayPanelDownload"
+              class="hero__act__overlay-panel-download"
+              data-active="false">
+            </div>
+            <div
+              id="hero-act-panelDownload"
+              class="hero__act__panel-download"
+              aria-hidden="true">
+              <div class="hero__act__panel-download__title">
+                <i class="bi bi-download hero__act__panel-download__icon"></i>
+                Download CV
+              </div>
+              <div class="hero__act__panel-download__links">
+                <a href="./assets/docs/MyCurriculumVitae2025.pdf" download="MyCurriculumVitae2025.pdf">
+                  <span class="hero__act__panel-download__link" id="hero-act-panelDownloadLink">
+                  CV
+                  </span>
+                </a>                
+              </div>
+            </div>
+
+            <div class="hero__act__btn-emailMe">
+              <a href="mailto:nugrandhika@gmail.com" class="hero__act__btn-emailMe__link">
+                <span class="bi bi-envelope hero__act__btn-emailMe__icon">
+                </span>
+                <span class="hero__act__btn-emailMe__label">Email Me</span>
+              </a>
+            </div>
+
+            <!-- Download button -->
+            <div class="hero__act__btn-downloadCv-min700">
+              <div class="hero__act__btn-downloadCv-min700__link" id="hero-act-btnDownloadCvMin700Link" >
+                <span class="bi bi-download hero__act__btn-downloadCv-min700__icon">
+                </span>
+                <span class="hero__act__btn-downloadCv-min700__label">Download CV</span>
+              </div>
+            </div>
+
+            <div class="hero__socialMedia">
+              <!-- Instagram button -->
+              <a href="#">
+                <i class="bi bi-instagram hero__sm__btn-instagram"></i>
+              </a>
+              <!-- Behance button -->
+              <a href="#">
+                <i class="bi bi-behance hero__sm__btn-behance"></i>
+              </a>
+              <!-- Dribbble button -->
+              <a href="#">
+                <i class="bi bi-dribbble hero__sm__btn-dribbble"></i>
+              </a>
+              <!-- Linkedin button -->
+              <a href="#">
+                <i class="bi bi-linkedin hero__sm__btn-linkedin"></i>
+              </a>
+              <!-- Whatsapp button -->
+              <a href="#">
+                <i class="bi bi-whatsapp hero__sm__btn-whatsapp"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- MAIN - SELECTED PROJECT ====================================================== -->
+    <section class="project" id="projects">
+      <div class="wrapper">
+        <div class="project__subtitle__wrapper">
+          <h2 class="project__subtitle">Selected Project</h2>
+        </div>
+        <div class="project__wrapper">
+          <div class="project__item">
+            <picture class="lazy">
+              <source media="(min-width: 768px)" data-srcset="./assets/images/project-01-1120w.png 1120w">
+              <source data-srcset="./assets/images/project-01-353w.png 353w">
+              <img data-srcset="./assets/images/project-01-353w.png" alt="Andhika Nugraha - Project 01" class="project__image">
+            </picture>
+            <picture>
+              <source media="(min-width: 768px)" srcset="./assets/images/stars-5-165w.png 165w">
+              <source srcset="./assets/images/stars-5-106w.png 106w">
+              <img src="./assets/images/stars-5-106w.png" alt="Andhika Nugraha - Rating 01" class="project__stars">
+            </picture>
+            <div class="project__content">
+              <p class="project__testimony">
+                "I have used this designer multiple times. Excellent quality, excellent to work with. I would recommend
+                highly!!"
+              </p>
+              <h3 class="project__customer">Karen.Thomas - USA</h3>
+              <div class="project__line-hr"></div>
+            </div>
+          </div>
+          <div class="project__item">
+            <picture class="lazy">
+              <source media="(min-width: 768px)" data-srcset="./assets/images/project-02-1120w.png 1120w">
+              <source data-srcset="./assets/images/project-02-353w.png 353w">
+              <img data-srcset="./assets/images/project-02-353w.png" alt="Andhika Nugraha - Project 02" class="project__image">
+            </picture>
+            <picture>
+              <source media="(min-width: 768px)" srcset="./assets/images/stars-5-165w.png 165w">
+              <source srcset="./assets/images/stars-5-106w.png 106w">
+              <img src="./assets/images/stars-5-106w.png" alt="Andhika Nugraha - Rating 02" class="project__stars">
+            </picture>
+            <div class="project__content">
+              <p class="project__testimony">
+                "The logo has become a strong identity for the company's social programs and received positive
+                appreciation from stakeholders. Thank you for your dedication and expertise!"
+              </p>
+              <h3 class="project__customer">Fadli Tanjung - Jakarta, Indonesia</h3>
+              <div class="project__line-hr"></div>
+            </div>
+          </div>
+          <div class="project__item">
+            <picture class="lazy">
+              <source media="(min-width: 768px)" data-srcset="./assets/images/project-03-1120w.png 1120w">
+              <source data-srcset="./assets/images/project-03-353w.png 353w">
+              <img data-srcset="./assets/images/project-03-353w.png" alt="Andhika Nugraha - Project 03" class="project__image">
+            </picture>
+            <picture>
+              <source media="(min-width: 768px)" srcset="./assets/images/stars-5-165w.png 165w">
+              <source srcset="./assets/images/stars-5-106w.png 106w">
+              <img src="./assets/images/stars-5-106w.png" alt="Andhika Nugraha - Rating 03" class="project__stars">
+            </picture>
+            <div class="project__content" >
+              <p class="project__testimony" id="blog">
+                "Thanks, Brother. I highly recommend your services and will definitely spread the word to my friends.
+                Wishing you continued success. The logo is excellent!"
+              </p>
+              <h3 class="project__customer">Topan Dewaji - Lombok, Indonesia</h3>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="project__cta">
+        <div class="wrapper">
+          <div class="project__cta__wrapper">
+            <h2 class="project__cta__subtitle">Interested working with me?</h2>
+            <h3 class="project__cta__text">See More Projects</h3>
+            <div class="project__cta__btn-emailMe">
+              <a href="mailto:nugrandhika@gmail.com" class="project__cta__btn-emailMe__link">
+                <span class="bi bi-envelope project__cta__btn-emailMe__icon">
+                </span>
+                <span class="project__cta__btn-emailMe__label">Email Me</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MAIN - SERVICES ============================================================== -->
+    <section class="services" id="services">
+      <div class="wrapper">
+        <div class="services__subtitle__wrapper">
+          <h2 class="services__subtitle">Services</h2>
+        </div>
+        <div class="services__wrapper">
+          <div class="services__item">
+            <picture class="lazy">              
+              <source media="(min-width: 768px)" data-srcset="./assets/images/service-01-347w.png 347w">
+              <source data-srcset="./assets/images/service-01-353w.png 353w">
+              <img data-srcset="./assets/images/service-01-353w.png" alt="Andhika Nugraha - Service 01" class="services__image">
+            </picture>
+            <div class="services__content">
+              <h2 class="services__item__subtitle">Logo &amp; Identity</h2>
+              <p class="services__description">
+                We create a cohesive visual identity (logo, palette, typography) and provide clear guidelines for
+                consistent brand implementation.
+              </p>
+            </div>
+          </div>
+
+          <div class="services__item">
+            <picture class="lazy">
+              <source media="(min-width: 768px)" data-srcset="./assets/images/service-02-347w.png 347w">
+              <source data-srcset="./assets/images/service-02-353w.png 353w">
+              <img data-srcset="./assets/images/service-02-353w.png" alt="Andhika Nugraha - Service 02" class="services__image">
+            </picture>
+            <div class="services__content">
+              <h2 class="services__item__subtitle">UI/UX</h2>
+              <p class="services__description">
+                We research users, wireframe and prototype intuitive interfaces, then deliver mockups and
+                developer-ready specs that optimize usability.
+              </p>
+            </div>
+          </div>
+
+          <div class="services__item">
+            <picture class="lazy">
+              <source media="(min-width: 768px)" data-srcset="./assets/images/service-03-347w.png 347w">
+              <source data-srcset="./assets/images/service-03-353w.png 353w">
+              <img data-srcset="./assets/images/service-03-353w.png" alt="Andhika Nugraha - Service 03" class="services__image">
+            </picture>
+            <div class="services__content">
+              <h2 class="services__item__subtitle">Motion</h2>
+              <p class="services__description">
+                We storyboard and animate logos with precise timing, delivering motion files and usage guidelines to
+                enhance brand impact online.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <!-- Scroll to top button -->
+  <i class="scroll-top-btn" id="scrollTopBtn">
+    <img src="./assets/images/scroll-up-02-50w.png" class="img-scroll-top-btn" alt="scroll-up button">
+  </i>
+  <!-- FOOTER ========================================================================= -->  
+	<section class="footer" id="contact">
+    <div class="wrapper">
+      <div class="footer__wrapper">
+        <div class="footer__content">
+          <h2 class="footer__subtitle">Get in touch</h2>
+          <p class="footer__text">
+            For business inquiry please send email to <a href="mailto:nugrandhika@gmail.com"><span
+                class="footer__email">nugrandhika@gmail.com</span></a>
+          </p>
+        </div>
+        <div class="footer__actions">
+          <div class="footer__socialMedia">
+            <!-- Instagram button -->
+            <a href="#">
+              <i class="bi bi-instagram footer__sm__btn-instagram"></i>
+            </a>
+            <!-- Behance button -->
+            <a href="#">
+              <i class="bi bi-behance footer__sm__btn-behance"></i>
+            </a>
+            <!-- Dribbble button -->
+            <a href="#">
+              <i class="bi bi-dribbble footer__sm__btn-dribbble"></i>
+            </a>
+            <!-- Linkedin button -->
+            <a href="#">
+              <i class="bi bi-linkedin footer__sm__btn-linkedin"></i>
+            </a>
+            <!-- Whatsapp button -->
+            <a href="#">
+              <i class="bi bi-whatsapp footer__sm__btn-whatsapp"></i>
+            </a>
+          </div>
+        </div>
+        <div class="footer__logo__container">
+          <a href="#">
+            <picture>
+              <source media="(min-width: 768px)" srcset="./assets/images/footer-logo-38w.png 38w">
+              <source srcset="./assets/images/footer-logo-24w.png 24w">
+              <img src="./assets/images/footer-logo-24w.png" alt="Andhika Nugraha - Footer Logo" class="footer__logo">
+            </picture>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- </footer> -->
+  <script src="./app/js/script.js"></script>
+</body>
+</html>
